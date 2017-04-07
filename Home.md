@@ -1,13 +1,16 @@
 # The Responsive jQuery Content Slider
 
-1. <a href="#purpose">Why should I use this slider?</a>
+1. <a href="#why">Why should I use this slider?</a>
 1. <a href="#how">How to install bxSlider?</a>
-1. <a href="/Options">Configuration options</a>
-1. <a href="/Callbacks">Callbacks</a>
-1. <a href="/Methods">Public methods</a>
-1. <a href="/Changelog">Changelog</a>
+1. [Configuration options|Options]
+1. [Callbacks|Callbacks]
+1. [Public methods|Methods]
+1. Found a bug? [[Read the guidelines first|Submitting a Bug]]!
+1. Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!
+1. Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!
+1. [Changelog|Changelog]
 
-<a name="purpose" />
+<a name="why" />
 ## Why should I use this slider?
 
 * Fully responsive - will adapt to any device
