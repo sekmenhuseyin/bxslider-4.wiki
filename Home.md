@@ -15,7 +15,8 @@
 ## How to install
 
 ### Step 1: Link required files
-First and most important, the jQuery library needs to be included (no need to download - link directly from Google). Next, download the package from this site and link the bxSlider CSS file (for the theme) and the bxSlider Javascript file.
+First and most important, the jQuery library needs to be included (no need to download - link directly from Google). 
+Next, download the package from this site and link the bxSlider CSS file (for the theme) and the bxSlider Javascript file.
 
 ```javascript
 <!-- jQuery library (served from Google) -->
@@ -27,7 +28,8 @@ First and most important, the jQuery library needs to be included (no need to do
 ```
 
 ### Step 2: Create HTML markup
-Create a <ul class="bxslider"> element, with a <li> for each slide. Slides can contain images, video, or any other HTML content!
+Create a &#lt;ul class="bxslider"&#gt; element, with a &#lt;li&#gt; for each slide. 
+Slides can contain images, video, or any other HTML content!
 
 ```javascript
 <ul class="bxslider">
@@ -39,7 +41,8 @@ Create a <ul class="bxslider"> element, with a <li> for each slide. Slides can c
 ```
 
 ### Step 3: Call the bxSlider
-Call .bxslider() on <ul class="bxslider">. Note that the call must be made inside of a $(document).ready() call, or the plugin will not work!
+Call .bxslider() on &#lt;ul class="bxslider"&#gt;. 
+Note that the call must be made inside of a $(document).ready() call, or the plugin will not work!
 
 ```javascript
 $(document).ready(function(){
