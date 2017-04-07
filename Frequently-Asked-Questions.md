@@ -52,7 +52,7 @@ Also remember that all slides should be the same width.
 
 To make all videos in a slider responsive, make sure the following is true:
 
-In the <head> of the document include the file: plugins/jquery.fitvids.js
+In the &lt;head&gt; of the document include the file: plugins/jquery.fitvids.js
 Specify the following option: video: true
 
 ### Why don't the "Next" / "Prev" controls appear in the theme?
