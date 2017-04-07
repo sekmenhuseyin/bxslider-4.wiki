@@ -1,16 +1,13 @@
 # The Responsive jQuery Content Slider
 
-1. <a href="#why">Why should I use this slider?</a>
-1. <a href="#how">How to install bxSlider?</a>
-1. [Configuration options|Options]
-1. [Callbacks|Callbacks]
-1. [Public methods|Methods]
+1. [[Configuration options|Options]]
+1. [[Callbacks|Callbacks]]
+1. [[Public methods|Methods]]
 1. Found a bug? [[Read the guidelines first|Submitting a Bug]]!
 1. Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!
 1. Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!
 1. [Changelog|Changelog]
 
-<a name="why" />
 ## Why should I use this slider?
 
 * Fully responsive - will adapt to any device
@@ -23,7 +20,6 @@
 * Browser support: Firefox, Chrome, Safari, iOS, Android, IE7+
 * Tons of configuration options
 
-<a name="how" />
 ## How to install
 
 ### Step 1: Link required files
