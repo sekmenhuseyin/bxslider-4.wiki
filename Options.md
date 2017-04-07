@@ -1,5 +1,15 @@
 # Configuration options
 
+1. <a href="#General">General Options</a>
+1. <a href="#Pager">Pager</a>
+1. <a href="#Controls">Controls</a>
+1. <a href="#Auto">Auto</a>
+1. <a href="#Carousel">Carousel</a>
+1. <a href="#Keyboard">Keyboard</a>
+1. <a href="#Accessibility">Accessibility</a>
+
+<a name="General" />
+
 ### General
 
 **mode**
@@ -194,6 +204,8 @@ default: 'bx-wrapper'
 options: string
 ```
 
+<a name="Pager" />
+
 ### Pager
 
 **pager**
@@ -243,6 +255,8 @@ If supplied, function is called on every slide element, and the returned value i
 default: null
 options: function(slideIndex)
 ```
+
+<a name="Controls" />
 
 ### Controls
 
@@ -334,6 +348,8 @@ default: false
 options: boolean (true / false)
 ```
 
+<a name="Auto" />
+
 ### Auto
 
 **auto**
@@ -391,6 +407,8 @@ default: 0
 options: integer
 ```
 
+<a name="Carousel" />
+
 ### Carousel
 
 **minSlides**
@@ -433,6 +451,8 @@ default: false
 options: boolean (true / false)
 ```
 
+<a name="Keyboard" />
+
 ### Keyboard
 
 **keyboardEnabled**
@@ -442,6 +462,8 @@ Allows for keyboard control of visible slider. Keypress ignored if slider not vi
 default: false
 options: boolean (true / false)
 ```
+
+<a name="Accessibility" />
 
 ### Accessibility
 
