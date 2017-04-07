@@ -1,5 +1,13 @@
 # The Responsive jQuery Content Slider
 
+1. <a href="#purpose">Why should I use this slider?</a>
+1. <a href="#how">How to install bxSlider?</a>
+1. <a href="/Options">Configuration options</a>
+1. <a href="/Callbacks">Callbacks</a>
+1. <a href="/Methods">Public methods</a>
+1. <a href="/Changelog">Changelog</a>
+
+<a name="purpose" />
 ## Why should I use this slider?
 
 * Fully responsive - will adapt to any device
@@ -12,10 +20,13 @@
 * Browser support: Firefox, Chrome, Safari, iOS, Android, IE7+
 * Tons of configuration options
 
+<a name="how" />
 ## How to install
 
 ### Step 1: Link required files
+
 First and most important, the jQuery library needs to be included (no need to download - link directly from Google).
+
 Next, download the package from this site and link the bxSlider CSS file (for the theme) and the bxSlider Javascript file.
 
 ```javascript
@@ -28,7 +39,9 @@ Next, download the package from this site and link the bxSlider CSS file (for th
 ```
 
 ### Step 2: Create HTML markup
+
 Create a &lt;ul class="bxslider"&gt; element, with a &lt;li&gt; for each slide.
+
 Slides can contain images, video, or any other HTML content!
 
 ```javascript
@@ -41,7 +54,9 @@ Slides can contain images, video, or any other HTML content!
 ```
 
 ### Step 3: Call the bxSlider
+
 Call .bxslider() on &lt;ul class="bxslider"&gt;.
+
 Note that the call must be made inside of a $(document).ready() call, or the plugin will not work!
 
 ```javascript
