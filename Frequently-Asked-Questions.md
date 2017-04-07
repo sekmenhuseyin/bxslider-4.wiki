@@ -95,9 +95,9 @@ From the command line:
 
 ### Contributing
 
-Everyone is welcome to help [contribute](CONTRIBUTING.md) and improve this project. There are several ways you can contribute:
+Everyone is welcome to help [contribute](Contributing) and improve this project. There are several ways you can contribute:
 
-* Reporting issues (please read [issue guidelines](https://github.com/necolas/issue-guidelines))
+* Reporting issues (please read issue guidelines)
 * Suggesting new features
 * Writing or refactoring code
 * Fixing [issues](https://github.com/roots/roots/issues)
