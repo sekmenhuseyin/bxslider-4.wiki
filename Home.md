@@ -6,7 +6,7 @@
 1. Found a bug? [[Read the guidelines first|Submitting a Bug]]!
 1. Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!
 1. Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!
-1. [Changelog|Changelog]
+1. [[Changelog|Changelog]]
 
 ## Why should I use this slider?
 
