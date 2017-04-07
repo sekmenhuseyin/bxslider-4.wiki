@@ -1,10 +1,12 @@
 # The Responsive jQuery Content Slider
 
+## CONTENTS
+
 1. [[Configuration options|Options]]
 1. [[Callbacks|Callbacks]]
 1. [[Public methods|Methods]]
-1. Found a bug? [[Read the guidelines first|Submitting a Bug]]!
-1. Want to submit a feature request? [[Read the guidelines first|Submitting-a-feature-request]]!
+1. Found a bug? [[Read the guidelines first|Contributing#Bugs]]!
+1. Want to submit a feature request? [[Read the guidelines first|Contributing#Requests]]!
 1. Do you have a question? See if it's answered in the [[FAQ|Frequently-Asked-Questions]]!
 1. [[Changelog|Changelog]]
 
